@@ -1,0 +1,48 @@
+{
+    "name": "BasiliyWolf/sigur-api-client",
+    "description": "PHP client library for SIGUR Public REST API version 1.6.7.60",
+    "type": "library",
+    "keywords": ["sigur", "api", "access control", "security", "rest"],
+    "homepage": "https://github.com/your-vendor/sigur-api-client",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Basiliy Wolf aka Vasilenko",
+            "email": "admin@basiliy-wolf.ru",
+            "homepage": "https://github.com/BasiliyWolf"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0",
+        "vlucas/phpdotenv": "^5.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SigurApi\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SigurApi\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit tests/",
+        "examples": [
+            "php examples/basic_usage.php",
+            "php examples/advanced_usage.php"
+        ]
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.0.x-dev"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
