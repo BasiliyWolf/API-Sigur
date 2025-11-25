@@ -33,7 +33,7 @@ A modern, powerful, and fully-featured PHP client for **SIGUR Public REST API v1
 ## 📦 Installation
 
 ```bash
-composer require your-vendor/sigur-api-client
+composer require basiliy-wolf/sigur-api-client
 ```
 
 ### Requirements
@@ -193,7 +193,7 @@ MIT License
 ## 📦 Установка
 
 ```bash
-composer require your-vendor/sigur-api-client
+composer require basiliy-wolf/sigur-api-client
 ```
 
 ### Требования

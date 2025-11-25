@@ -1,5 +1,5 @@
 {
-    "name": "BasiliyWolf/sigur-api-client",
+    "name": "basiliy-wolf/sigur-api-client",
     "description": "PHP client library for SIGUR Public REST API version 1.6.7.60",
     "type": "library",
     "keywords": ["sigur", "api", "access control", "security", "rest"],

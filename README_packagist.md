@@ -8,7 +8,7 @@ A modern PHP client for the **SIGUR Public REST API** (v1.6.7.60).
 ## Installation
 
 ```bash
-composer require your-vendor/sigur-api-client
+composer require basiliy-wolf/sigur-api-client
 ```
 
 ## Features
